@@ -1,0 +1,29 @@
+{
+  "id": "sharh-usul-itiqad-lalika",
+  "type": "matn",
+  "category": "Aqidah",
+  "title_ar": "شرح أصول اعتقاد أهل السنة والجماعة",
+  "title_fr": "Sharh Usul I‘tiqad Ahl as-Sunnah wa-l-Jama‘ah",
+  "author": "الإمام أبو القاسم هبة الله بن الحسن اللالكائي الطبري (ت 418 هـ)",
+  "description": "مصنف أثري يجمع آثار السلف وأقوال أئمة أهل الحديث في مسائل الاعتقاد. Transcription arabe disponible sur Wikisource, téléchargée puis conservée localement après la première connexion.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/كتاب_اعتقاد_أهل_السنة ; le texte est présenté sous le titre « شرح أصول اعتقاد أهل السنة والجماعة » et la chaîne de transmission cite أبا القاسم هبة الله بن الحسن بن منصور الطبري اللالكائي.",
+  "version": "Texte arabe Wikisource · téléchargement et cache local à la première connexion",
+  "license": "Transcription consultée sur Wikisource. Respecter la licence affichée sur la page source et conserver l’attribution ; les éventuels éléments éditoriaux peuvent avoir des droits distincts.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "1",
+      "title_ar": "شرح أصول اعتقاد أهل السنة والجماعة",
+      "title_fr": "Texte arabe complet",
+      "items": [
+        {
+          "n": 1,
+          "ar": "النص المتاح غير محمّل حالياً. اتصل بالإنترنت ثم أعد تشغيل التطبيق.",
+          "fr": "Le texte arabe disponible sur la page Wikisource sera téléchargé lors de la première connexion, puis conservé localement.",
+          "en": "The Arabic text available on the Wikisource page will be downloaded on the first connection and then cached locally.",
+          "ref": "Wikisource · téléchargement différé"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kitab-tawhid",
+  "type": "matn",
+  "category": "Aqidah et Tawhid",
+  "title_ar": "كتاب التوحيد",
+  "title_fr": "Kitab at-Tawhid",
+  "author": "محمد بن عبد الوهاب",
+  "description": "النص العربي الكامل يُحمَّل من ويكي مصدر عند توفر الإنترنت، ثم يُحفَظ محلياً لقراءته دون اتصال.",
+  "source": "Wikisource : https://ar.wikisource.org/wiki/كتاب_التوحيد_الذي_هو_حق_الله_على_العبيد ; PDF : https://ar.wikisource.org/wiki/ملف:كتاب_التوحيد.pdf",
+  "version": "Récupération complète via API Parse Wikisource · cache local v3",
+  "license": "Wikisource signale un scan dans le domaine public ; vérifier chaque transcription/édition avant redistribution.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "1",
+      "title_ar": "باب فضل التوحيد وما يكفر من الذنوب",
+      "title_fr": "Chapitre sur le mérite du tawhid",
+      "items": [
+        {
+          "n": 1,
+          "ar": "كتاب التوحيد الذي هو حق الله على العبيد",
+          "ref": "Titre du livre"
+        },
+        {
+          "n": 2,
+          "ar": "قال ابن مسعود رضي الله عنه: من أراد أن ينظر إلى وصية محمد ﷺ التي عليها خاتمة فليقرأ قوله تعالى: قُلْ تَعَالَوْا أَتْلُ مَا حَرَّمَ رَبُّكُمْ عَلَيْكُمْ",
+          "ref": "Wikisource · ouverture"
+        },
+        {
+          "n": 3,
+          "ar": "وعن معاذ بن جبل رضي الله عنه قال: كنت رديف النبي ﷺ على حمار فقال لي: يا معاذ أتدري ما حق الله على العباد، وما حق العباد على الله؟",
+          "ref": "Wikisource · ouverture"
+        }
+      ]
+    }
+  ]
+}

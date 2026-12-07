@@ -1,0 +1,29 @@
+{
+  "id": "ikhtisar-ulum-hadith-ibn-kathir",
+  "type": "matn",
+  "category": "Ulum al-Hadith",
+  "title_ar": "اختصار علوم الحديث (الباعث الحثيث)",
+  "title_fr": "Ikhtisar Ulum al-Hadith — Al-Ba‘ith al-Hathith",
+  "author": "الإمام إسماعيل بن عمر بن كثير (ت 774 هـ)",
+  "description": "Ouvrage de méthodologie du hadith d’Ibn Kathir, résumé et réorganisé à partir de la Muqaddima d’Ibn al-Salah, avec des remarques propres à l’auteur. Le texte traite notamment des catégories de hadith, de l’isnad, du jarh wa ta‘dil et des narrateurs.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/اختصار_علوم_الحديث ; le sommaire contient les 65 types annoncés et le texte se clôt explicitement par « وهذا آخر ما يسره الله تعالى من اختصار علوم الحديث ».",
+  "version": "Transcription arabe complète contrôlée à la première connexion et mise en cache locale.",
+  "license": "Texte ancien ; transcription Wikisource sous la licence affichée sur la page. Attribution conservée.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "pending",
+      "title_ar": "النص الكامل",
+      "title_fr": "Texte intégral vérifié requis",
+      "items": [
+        {
+          "n": 1,
+          "ar": "سيظهر الكتاب بعد تنزيل النص الكامل والتحقق منه.",
+          "fr": "Le livre sera affiché après téléchargement et vérification du texte intégral.",
+          "en": "The book will appear after the complete text has been downloaded and verified.",
+          "ref": "Wikisource · contrôle d’intégrité"
+        }
+      ]
+    }
+  ]
+}

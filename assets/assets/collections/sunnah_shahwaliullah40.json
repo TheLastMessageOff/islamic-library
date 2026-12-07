@@ -1,0 +1,262 @@
+{
+  "id": "sunnah-shahwaliullah40",
+  "type": "hadith",
+  "category": "Hadith",
+  "title_ar": "أربعون الشاه ولي الله الدهلوي",
+  "title_fr": "Forty Hadith of Shah Waliullah",
+  "author": "",
+  "description": "40 narrations téléchargées. Anglais : 40. Français : 0. Les lacunes éventuelles sont conservées comme absences, sans texte reconstitué.",
+  "source": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/v1.2.0/db/by_book/forties/shahwaliullah40.json ; traductions complémentaires éventuelles : fawazahmed0/hadith-api (shahwaliullah40).",
+  "version": "AhmedBaset/hadith-json v1.2.0 + éditions publiques fawazahmed0/hadith-api@1",
+  "license": "Les licences des dépôts logiciels ne garantissent pas automatiquement les droits sur les textes et traductions importés. Vérifier les droits de redistribution avant toute publication.",
+  "language": "ar+en",
+  "sections": [
+    {
+      "id": "0",
+      "title_ar": "الكتاب 0",
+      "title_fr": "Kitab 0",
+      "items": [
+        {
+          "n": 1,
+          "ar": "لَیْسَ الْخَبَرُ کَالْمُعَایَنَةِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41026",
+          "en": "The report is not like witnessing."
+        },
+        {
+          "n": 2,
+          "ar": "الْحَرْبُ خُدَعَةٌ",
+          "ref": "Forty Hadith of Shah Waliullah · 41027",
+          "en": "War is deception."
+        },
+        {
+          "n": 3,
+          "ar": "الْمُسْلِمُ مِرْآةُ الْمُسْلِمِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41028",
+          "en": "A Muslim is a mirror of the Muslim."
+        },
+        {
+          "n": 4,
+          "ar": "الْمُسْتَشَارُ مُؤتَمَنٌ",
+          "ref": "Forty Hadith of Shah Waliullah · 41029",
+          "en": "Someone whose advice is sought is in a position of trust."
+        },
+        {
+          "n": 5,
+          "ar": "الدَّالُّ عَلَی الْخَیْرِ کَفَاعِلِهِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41030",
+          "en": "The person guiding (someone) to do a good deed, is like the one performing the good deed."
+        },
+        {
+          "n": 6,
+          "ar": "إِسْتَعِیْنُوْا عَلَی الْحَوَائِجِ بِالْکِتْمَانِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41031",
+          "en": "Seek help for any needs discreetly."
+        },
+        {
+          "n": 7,
+          "ar": "إِتَّقُوْا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+          "ref": "Forty Hadith of Shah Waliullah · 41032",
+          "en": "Protect yourself from the fire even with a part of a date."
+        },
+        {
+          "n": 8,
+          "ar": "الدُّنْیَا سِجْنُ الْمُؤمِنِ وَ جَنَّةُ الْکَافِرِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41033",
+          "en": "The world is the believer’s prison and the disbeliever’s paradise."
+        },
+        {
+          "n": 9,
+          "ar": "الْحَیَاءُ خَیْرٌ کُلُّهُ",
+          "ref": "Forty Hadith of Shah Waliullah · 41034",
+          "en": "Modesty is entirely good."
+        },
+        {
+          "n": 10,
+          "ar": "عِدَةُ الْمُؤمِنِ کَاَخْذِ الْکَفِّ",
+          "ref": "Forty Hadith of Shah Waliullah · 41035",
+          "en": "The word of the believer is like seizing of the hand."
+        },
+        {
+          "n": 11,
+          "ar": "لَا یَحِلُّ لِمُؤمِنٍ اَنْ یَّجُهْرَ أخَاهُ فَوقَ ثَلَاثَةِ أیَّامٍ",
+          "ref": "Forty Hadith of Shah Waliullah · 41036",
+          "en": "It is unlawful for a believer to sever relations with his brother for more than three days."
+        },
+        {
+          "n": 12,
+          "ar": "لَیْسَ مِنَّا مَنْ غَشَّنَا",
+          "ref": "Forty Hadith of Shah Waliullah · 41037",
+          "en": "He is not one of us who cheats us."
+        },
+        {
+          "n": 13,
+          "ar": "مَا قَلَّ وَكَفَى خَيْرٌ مِمَّا كَثُرَ وَأَلْهَى",
+          "ref": "Forty Hadith of Shah Waliullah · 41038",
+          "en": "A little that suffices is better than an abundance that distracts."
+        },
+        {
+          "n": 14,
+          "ar": "الرَّاجِعُ فِيْ هِبَتِهِ کَالرَّاجِعِ فِيْ قَیْئِهِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41039",
+          "en": "Someone who takes back his gift is like someone who eats his vomit."
+        },
+        {
+          "n": 15,
+          "ar": "الْبَلَاءُ مُوَکِّلٌ بِالْمَنْطِقِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41040",
+          "en": "Affliction comes from (loose) talk."
+        },
+        {
+          "n": 16,
+          "ar": "النَّاسُ کَأسْنَانِ الْمُشْطِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41041",
+          "en": "People are like the teeth of a comb."
+        },
+        {
+          "n": 17,
+          "ar": "الْغِنَى غِنَى النَّفْسِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41042",
+          "en": "Richness lies in the richness of the soul."
+        },
+        {
+          "n": 18,
+          "ar": "الْسَّعِیْدُ مَنْ وُّعِظَ بِغَیْرِهِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41043",
+          "en": "The felicitous person takes lessons from (the actions of) others."
+        },
+        {
+          "n": 19,
+          "ar": "وَ إِنَّ مِنَ الشِّعْرِ لَحِکْمَةً وَاِنَّ مِنَ الْبَیَانِ لَسِحْرًا",
+          "ref": "Forty Hadith of Shah Waliullah · 41044",
+          "en": "Indeed, in poetry there is wisdom and in eloquence there is magic."
+        },
+        {
+          "n": 20,
+          "ar": "عَفْوُ الْمُلُوْكِ إِبْقَاءٌ لِلْمُلْكِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41045",
+          "en": "The king’s pardon preserves the kingdom."
+        },
+        {
+          "n": 21,
+          "ar": "اَلْمَرْءُ مَعَ مَنْ أَحَبَّ",
+          "ref": "Forty Hadith of Shah Waliullah · 41046",
+          "en": "A man will be with whom he loves."
+        },
+        {
+          "n": 22,
+          "ar": "مَا هَلَكَ إمْرُؤٌ عَرَفَ قَدْرَهُ",
+          "ref": "Forty Hadith of Shah Waliullah · 41047",
+          "en": "A man who knows his worth will not be ruined."
+        },
+        {
+          "n": 23,
+          "ar": "اَلْوَلَدُ لِلْفِرَاشِ وَ لِلْعَاهِرِ الْحَجَرُ",
+          "ref": "Forty Hadith of Shah Waliullah · 41048",
+          "en": "The child belongs to the bed and stoning is for the adulterer."
+        },
+        {
+          "n": 24,
+          "ar": "الْیَدُ الْعُلْیَا خَیْرٌ مِّنَ الْیَدِ السُّفْلَی",
+          "ref": "Forty Hadith of Shah Waliullah · 41049",
+          "en": "The upper hand is superior to the lower hand."
+        },
+        {
+          "n": 25,
+          "ar": "لَا شَکَرَ اللهَ مَنْ لَّا یَشْکُرُ النَّاسَ",
+          "ref": "Forty Hadith of Shah Waliullah · 41050",
+          "en": "He does not thank Allah who does not thank people."
+        },
+        {
+          "n": 26,
+          "ar": "حُبُّكَ الشَّيْءَ یُعْمِيْ وَ یُصِمُّ",
+          "ref": "Forty Hadith of Shah Waliullah · 41051",
+          "en": "Your love of something can blind and deafen (you)."
+        },
+        {
+          "n": 27,
+          "ar": "جُبِلَتِ الْقُلُوبُ عَلی حُبَّ مَنْ اَحْسَنَ اِلَیْهَا وَ بُغْضِ مَنْ اَسَاءَ اِلَیْهَا",
+          "ref": "Forty Hadith of Shah Waliullah · 41052",
+          "en": "Hearts are predisposed to love someone who does them good and detest someone who does them harm."
+        },
+        {
+          "n": 28,
+          "ar": "الْتَّائِبُ مِنَ الذَّنْبِ کَمَنْ لَا ذَنْبَ لَهُ",
+          "ref": "Forty Hadith of Shah Waliullah · 41053",
+          "en": "One who repents from sin is like someone without sin."
+        },
+        {
+          "n": 29,
+          "ar": "الشَّاهِدُ یَرَی مَا لَا یَرَاهُ الْغَائِبُ",
+          "ref": "Forty Hadith of Shah Waliullah · 41054",
+          "en": "The person who actually witnesses an (event) sees that which one who is absent does not."
+        },
+        {
+          "n": 30,
+          "ar": "اِذا جَاءَکُمْ کَرِیْمُ قَوْمٍ فَاَکْرِمُوهُ",
+          "ref": "Forty Hadith of Shah Waliullah · 41055",
+          "en": "If the nobleman of a people comes to you, honour him."
+        },
+        {
+          "n": 31,
+          "ar": "الْیَمِینُ الْفَاجِرَةُ تَدَعُ الدِّیَارَ الْبَلَاقِعَ",
+          "ref": "Forty Hadith of Shah Waliullah · 41056",
+          "en": "False oaths lay waste to home (lands)."
+        },
+        {
+          "n": 32,
+          "ar": "مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِیْدٌ",
+          "ref": "Forty Hadith of Shah Waliullah · 41057",
+          "en": "Whoever is killed attempting to save his property is a martyr."
+        },
+        {
+          "n": 33,
+          "ar": "الْاَعْمَالُ بِالنِّیَّةِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41058",
+          "en": "Actions are through intentions."
+        },
+        {
+          "n": 34,
+          "ar": "سَیِّدُ الْقَوْمِ خَادِمُهُمْ",
+          "ref": "Forty Hadith of Shah Waliullah · 41059",
+          "en": "The leader of a people is their servant."
+        },
+        {
+          "n": 35,
+          "ar": "خَیْرُ الْأُمُوْرِ أَوْسَطُهَا",
+          "ref": "Forty Hadith of Shah Waliullah · 41060",
+          "en": "The best of affairs is that which is balanced."
+        },
+        {
+          "n": 36,
+          "ar": "اَللَّهُمَّ بَارِكْ فِیْ أُمَّتِیْ فِی بُکُوْرِهَا یَوْمَ الْخَمِیْسِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41061",
+          "en": "O Allah, bless my nation in its early rising on Thursdays!"
+        },
+        {
+          "n": 37,
+          "ar": "کَادَ الْفَقْرُ أَنْ یَکُوْنَ کُفْرًا",
+          "ref": "Forty Hadith of Shah Waliullah · 41062",
+          "en": "Poverty can almost turn into disbelief."
+        },
+        {
+          "n": 38,
+          "ar": "الْسَّفَرُ قِطْعَةٌ مِّنَ الْعَذَابِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41063",
+          "en": "Travelling is a portion of punishment."
+        },
+        {
+          "n": 39,
+          "ar": "خَیْرُ زَّادِ الْتَّقْوَی",
+          "ref": "Forty Hadith of Shah Waliullah · 41064",
+          "en": "The best of provision is God-Consciousness (taqwa)."
+        },
+        {
+          "n": 40,
+          "ar": "الْمَجَالِسُ بِالْاَمَانَةِ",
+          "ref": "Forty Hadith of Shah Waliullah · 41065",
+          "en": "Meetings are under trust."
+        }
+      ]
+    }
+  ]
+}

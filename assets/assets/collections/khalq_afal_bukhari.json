@@ -1,0 +1,29 @@
+{
+  "id": "khalq-afal-bukhari",
+  "type": "matn",
+  "category": "Aqidah",
+  "title_ar": "خلق أفعال العباد والرد على الجهمية وأصحاب التعطيل",
+  "title_fr": "Khalq Af‘al al-‘Ibad — La création des actes des serviteurs",
+  "author": "الإمام محمد بن إسماعيل البخاري (ت 256 هـ)",
+  "description": "Ouvrage de l’imam al-Bukhari sur les actes des serviteurs et la question du Coran, transmis dans le corpus ancien des écrits de croyance. Le texte complet n’est affiché qu’après vérification du téléchargement.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/خلق_الأفعال ; la page indique le titre complet « خلق أفعال العباد والرد على الجهمية وأصحاب التعطيل » et l’attribution à al-Bukhari. Transcription avec 11 rubriques et une numérotation allant jusqu’au n° 664.",
+  "version": "Transcription arabe intégrale contrôlée à la première connexion et mise en cache locale.",
+  "license": "Texte ancien en domaine public ; transcription Wikisource sous licence affichée sur la page. Conserver l’attribution à la source.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "pending",
+      "title_ar": "النص الكامل",
+      "title_fr": "Texte intégral vérifié requis",
+      "items": [
+        {
+          "n": 1,
+          "ar": "سيظهر الكتاب بعد تنزيل النص الكامل والتحقق منه.",
+          "fr": "Le livre sera affiché après téléchargement et vérification du texte intégral.",
+          "en": "The book will appear after the complete text has been downloaded and verified.",
+          "ref": "Wikisource · contrôle d’intégrité"
+        }
+      ]
+    }
+  ]
+}

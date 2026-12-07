@@ -1,0 +1,28 @@
+{
+  "id": "hisn-al-muslim",
+  "type": "matn",
+  "category": "Adhkar",
+  "title_ar": "حصن المسلم",
+  "title_fr": "La Citadelle du musulman",
+  "author": "سعيد بن علي بن وهف القحطاني",
+  "description": "Édition de démarrage : entrée vérifiée et lien vers le catalogue complet. Le catalogue OpenDua annonce 267 invocations et 132 chapitres. Les traductions éditoriales sont sous CC BY 4.0 ; les enregistrements audio sont soumis à une licence séparée et ne sont pas copiés dans ce correctif.",
+  "source": "OpenDua v0.0.4, catalogue Hisn al-Muslim : https://opendua.org/developers ; données : https://opendua.org/v0.0.4/catalogue.json",
+  "version": "0.0.4 · extrait d’amorçage",
+  "license": "Texte religieux sous-jacent attribué à Hisn al-Muslim ; métadonnées/anglais OpenDua CC BY 4.0 ; audio non redistribué.",
+  "language": "ar+en",
+  "sections": [
+    {
+      "id": "1",
+      "title_ar": "أذكار الاستيقاظ من النوم",
+      "title_fr": "Invocations au réveil",
+      "items": [
+        {
+          "n": 1,
+          "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ",
+          "en": "All praise is for Allah who gave us life after having taken it from us, and unto Him is the resurrection.",
+          "ref": "Hisn al-Muslim · OpenDua entry-000001 · audio source not bundled"
+        }
+      ]
+    }
+  ]
+}

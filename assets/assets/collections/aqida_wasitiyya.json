@@ -1,0 +1,42 @@
+{
+  "id": "aqida-wasitiyya",
+  "type": "matn",
+  "category": "Aqidah",
+  "title_ar": "العقيدة الواسطية",
+  "title_fr": "Al-Aqida al-Wasitiyya",
+  "author": "أحمد بن عبد الحليم ابن تيمية",
+  "description": "النص العربي الكامل يُحمَّل من ويكي مصدر عند توفر الإنترنت، ثم يُحفَظ محلياً لقراءته دون اتصال.",
+  "source": "Wikisource arabe, العقيدة الواسطية : https://ar.wikisource.org/wiki/العقيدة_الواسطية ; cours audio : IslamHouse / صالح الفوزان.",
+  "version": "Récupération complète via API Parse Wikisource · cache local v3",
+  "license": "Wikisource : attribution conservée ; consulter la licence indiquée sur la page source.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "1",
+      "title_ar": "المقدمة والإيمان",
+      "title_fr": "Introduction et foi",
+      "items": [
+        {
+          "n": 1,
+          "ar": "الحمد لله الذي أرسل رسوله بالهدى ودين الحق ليظهره على الدين كله وكفى بالله شهيداً.",
+          "ref": "Wikisource · introduction"
+        },
+        {
+          "n": 2,
+          "ar": "وأشهد أن لا إله إلا الله وحده لا شريك له إقراراً به وتوحيداً، وأشهد أن محمداً عبده ورسوله صلى الله عليه وعلى آله وسلم تسليماً مزيداً.",
+          "ref": "Wikisource · introduction"
+        },
+        {
+          "n": 3,
+          "ar": "فهذا اعتقاد الفرقة الناجية المنصورة إلى قيام الساعة، أهل السنة والجماعة، وهو الإيمان بالله وملائكته وكتبه ورسله والبعث بعد الموت والإيمان بالقدر خيره وشره.",
+          "ref": "Wikisource · introduction"
+        },
+        {
+          "n": 4,
+          "ar": "ومن الإيمان بالله: الإيمان بما وصف به نفسه في كتابه وبما وصفه به رسوله محمد ﷺ من غير تحريف ولا تعطيل، ومن غير تكييف ولا تمثيل.",
+          "ref": "Wikisource · opening passage"
+        }
+      ]
+    }
+  ]
+}

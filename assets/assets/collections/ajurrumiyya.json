@@ -1,0 +1,42 @@
+{
+  "id": "ajurrumiyya",
+  "type": "matn",
+  "category": "Langue arabe",
+  "title_ar": "الآجرومية",
+  "title_fr": "Al-Ajurrumiyya",
+  "author": "محمد بن محمد بن داود الصنهاجي (ابن آجروم)",
+  "description": "النص العربي الكامل يُحمَّل من ويكي مصدر عند توفر الإنترنت، ثم يُحفَظ محلياً لقراءته دون اتصال.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/الآجرومية_في_النحو ; scan ancien : https://ar.wikisource.org/wiki/ملف:الآجرومية_في_قواعد_علم_العربية.pdf",
+  "version": "Récupération complète via API Parse Wikisource · cache local v3",
+  "license": "Wikisource signale une édition ancienne dans le domaine public ; vérifier la révision textuelle.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "1",
+      "title_ar": "باب الكلام والإعراب",
+      "title_fr": "La parole et la déclinaison",
+      "items": [
+        {
+          "n": 1,
+          "ar": "الكلام هو اللفظ المركب المفيد بالوضع وأقسامه ثلاثة اسم وفعل وحرف جاء لمعنى.",
+          "ref": "Wikisource · باب الكلام"
+        },
+        {
+          "n": 2,
+          "ar": "فالاسم يعرف بالخفض والتنوين ودخول الألف واللام وحروف الخفض وهي من وإلى وعن وعلى وفي ورب والباء والكاف واللام.",
+          "ref": "Wikisource · باب الكلام"
+        },
+        {
+          "n": 3,
+          "ar": "والفعل يعرف بقد والسين وسوف وتاء التأنيث الساكنة والحرف ما لا يصلح معه دليل الاسم ولا دليل الفعل.",
+          "ref": "Wikisource · باب الكلام"
+        },
+        {
+          "n": 4,
+          "ar": "الإعراب تغيير أواخر الكلم لاختلاف العوامل الداخلة عليها لفظاً أو تقديراً وأقسامه أربعة رفع ونصب وخفض وجزم.",
+          "ref": "Wikisource · باب الإعراب"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "kitab-al-wara-ibn-abi-dunya",
+  "type": "matn",
+  "category": "Adab",
+  "title_ar": "كتاب الورع",
+  "title_fr": "Kitab al-Wara‘ — Le Livre de la scrupulosité",
+  "author": "أبو بكر عبد الله بن محمد بن عبيد بن سفيان القرشي، المعروف بابن أبي الدنيا (ت 281 هـ)",
+  "description": "Recueil d’athar et de récits sur le scrupule religieux, la piété et l’évitement des ambiguïtés. Les récits du recueil ne sont pas tous authentifiés individuellement : ne pas les présenter comme des hadiths sahih sans vérification de leurs chaînes.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/كتاب_الورع ; la transcription se termine explicitement par « آخر كتاب الورع » et comporte 231 entrées numérotées.",
+  "version": "Transcription arabe intégrale contrôlée à la première connexion et mise en cache locale.",
+  "license": "Texte ancien en domaine public ; transcription Wikisource sous licence affichée sur la page. Conserver l’attribution à la source.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "pending",
+      "title_ar": "النص الكامل",
+      "title_fr": "Texte intégral vérifié requis",
+      "items": [
+        {
+          "n": 1,
+          "ar": "سيظهر الكتاب بعد تنزيل النص الكامل والتحقق منه.",
+          "fr": "Le livre sera affiché après téléchargement et vérification du texte intégral.",
+          "en": "The book will appear after the complete text has been downloaded and verified.",
+          "ref": "Wikisource · contrôle d’intégrité"
+        }
+      ]
+    }
+  ]
+}

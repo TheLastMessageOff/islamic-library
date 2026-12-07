@@ -1,0 +1,14 @@
+{
+  "id": "fiqh-shafii-al-umm",
+  "type": "matn",
+  "category": "Fiqh shaféite",
+  "title_ar": "الأم",
+  "title_fr": "Al-Umm — Imam al-Shafi‘i",
+  "author": "الإمام محمد بن إدريس الشافعي",
+  "description": "Transcription collaborative de Wikisource, assemblée à partir des 79 chapitres référencés dans son sommaire. Attention : la page de la source indique un état de transcription de 50 % ; le texte affiché n’est donc pas garanti intégral et doit être comparé à une édition imprimée.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/كتاب_الأم",
+  "version": "79 pages de chapitres récupérées à la première connexion et mises en cache dans les fichiers de l’application. Transcription non certifiée intégrale.",
+  "license": "Texte ancien ; statut et conditions de réutilisation de la transcription Wikisource à vérifier avant redistribution publique.",
+  "language": "ar",
+  "sections": []
+}

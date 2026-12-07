@@ -1,0 +1,29 @@
+{
+  "id": "kitab-al-arsh-dhahabi",
+  "type": "matn",
+  "category": "Aqidah",
+  "title_ar": "كتاب العرش",
+  "title_fr": "Kitab al-‘Arsh — Le Livre du Trône",
+  "author": "الإمام شمس الدين محمد بن أحمد بن عثمان الذهبي (ت 748 هـ)",
+  "description": "كتاب في الآثار والنقول المتعلقة بالعرش وعلو الله، منسوب إلى الإمام الذهبي. Transcription arabe disponible sur Wikisource, téléchargée puis conservée localement après la première connexion.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/الذهبي_في_العرش ; la page porte le titre « كتاب العرش » et attribue le texte à أبي عبد الله محمد بن أحمد بن عثمان الذهبي.",
+  "version": "Texte arabe Wikisource · téléchargement et cache local à la première connexion",
+  "license": "Transcription consultée sur Wikisource. Respecter la licence affichée sur la page source et conserver l’attribution ; les éventuels éléments éditoriaux peuvent avoir des droits distincts.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "1",
+      "title_ar": "كتاب العرش",
+      "title_fr": "Texte arabe complet",
+      "items": [
+        {
+          "n": 1,
+          "ar": "النص المتاح غير محمّل حالياً. اتصل بالإنترنت ثم أعد تشغيل التطبيق.",
+          "fr": "Le texte arabe disponible sur la page Wikisource sera téléchargé lors de la première connexion, puis conservé localement.",
+          "en": "The Arabic text available on the Wikisource page will be downloaded on the first connection and then cached locally.",
+          "ref": "Wikisource · téléchargement différé"
+        }
+      ]
+    }
+  ]
+}

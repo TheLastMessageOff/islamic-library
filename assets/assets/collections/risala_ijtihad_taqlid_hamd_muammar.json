@@ -1,0 +1,29 @@
+{
+  "id": "risala-ijtihad-taqlid-hamd-muammar",
+  "type": "matn",
+  "category": "Fiqh",
+  "title_ar": "رسالة الاجتهاد والتقليد",
+  "title_fr": "Risala al-Ijtihad wa at-Taqlid — Épître sur l’ijtihad et le taqlid",
+  "author": "حمد بن ناصر بن عثمان بن معمر (ت 1225 هـ)",
+  "description": "Épître de jurisprudence et de méthodologie juridique attribuée à Hamd ibn Nasir ibn Muammar. Elle traite de l’ijtihad, du suivi des preuves et du taqlid. Ce n’est pas un manuel complet de fiqh pratique.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/رسالة_الاجتهاد_والتقليد ; la page comporte 17 sections et se termine par une formule de clôture et des notes éditoriales.",
+  "version": "Transcription arabe complète contrôlée à la première connexion et mise en cache locale.",
+  "license": "Texte ancien ; transcription Wikisource sous la licence affichée sur la page. Attribution conservée.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "pending",
+      "title_ar": "النص الكامل",
+      "title_fr": "Texte intégral vérifié requis",
+      "items": [
+        {
+          "n": 1,
+          "ar": "سيظهر الكتاب بعد تنزيل النص الكامل والتحقق منه.",
+          "fr": "Le livre sera affiché après téléchargement et vérification du texte intégral.",
+          "en": "The book will appear after the complete text has been downloaded and verified.",
+          "ref": "Wikisource · contrôle d’intégrité"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "itiqad-aimmat-hadith",
+  "type": "matn",
+  "category": "Aqidah",
+  "title_ar": "اعتقاد أئمة الحديث",
+  "title_fr": "I‘tiqad A’immat al-Hadith — La croyance des imams du hadith",
+  "author": "الإمام أبو بكر أحمد بن إبراهيم الإسماعيلي (ت 371 هـ)",
+  "description": "رسالة في أصول اعتقاد أهل الحديث، منسوبة إلى الإمام أبي بكر الإسماعيلي. Transcription arabe disponible sur Wikisource, téléchargée puis conservée localement après la première connexion.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/اعتقاد_أئمة_الحديث ; texte attribué à Abū Bakr al-Ismāʿīlī.",
+  "version": "Texte arabe Wikisource · téléchargement et cache local à la première connexion",
+  "license": "Transcription consultée sur Wikisource. Respecter la licence affichée sur la page source et conserver l’attribution ; les éventuels éléments éditoriaux peuvent avoir des droits distincts.",
+  "language": "ar",
+  "sections": [
+    {
+      "id": "1",
+      "title_ar": "اعتقاد أئمة الحديث",
+      "title_fr": "Texte arabe complet",
+      "items": [
+        {
+          "n": 1,
+          "ar": "النص المتاح غير محمّل حالياً. اتصل بالإنترنت ثم أعد تشغيل التطبيق.",
+          "fr": "Le texte arabe disponible sur la page Wikisource sera téléchargé lors de la première connexion, puis conservé localement.",
+          "en": "The Arabic text available on the Wikisource page will be downloaded on the first connection and then cached locally.",
+          "ref": "Wikisource · téléchargement différé"
+        }
+      ]
+    }
+  ]
+}

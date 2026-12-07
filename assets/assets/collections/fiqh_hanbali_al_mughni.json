@@ -1,0 +1,14 @@
+{
+  "id": "fiqh-hanbali-al-mughni",
+  "type": "matn",
+  "category": "Fiqh hanbalite",
+  "title_ar": "المغني",
+  "title_fr": "Al-Mughni — Ibn Qudama",
+  "author": "موفق الدين عبد الله بن أحمد بن قدامة المقدسي",
+  "description": "Transcription Wikisource assemblée à partir des 74 chapitres liés dans le sommaire disponible. La présence de tous les chapitres référencés ne garantit pas à elle seule que chaque page soit complète ; comparer avec l’édition imprimée avant étude juridique.",
+  "source": "Wikisource arabe : https://ar.wikisource.org/wiki/المغني",
+  "version": "74 pages de chapitres récupérées à la première connexion et mises en cache localement. Couverture du sommaire vérifiée, intégralité éditoriale non certifiée.",
+  "license": "Texte ancien ; conditions de réutilisation de la transcription collaborative à vérifier avant redistribution publique.",
+  "language": "ar",
+  "sections": []
+}
